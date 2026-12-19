@@ -1,6 +1,6 @@
 # LemFan — The Sales Path
 
-How LemFan gets sold, in stages, in order. Every stage says what it earns and what blocks it. Anything that is an idea rather than a decision is labeled **PROPOSED**. Prices that are decided are Bill's, set November 3, 2026.
+How LemFan gets sold, in stages, in order. Every stage says what it earns and what blocks it. Anything that is an idea rather than a decision is labeled **PROPOSED**. Prices that are decided are LemDev's, set November 3, 2026.
 
 **Where things stand today: $0 in sales, $0 in revenue, zero customers.** LemFan runs in this house and nowhere else so far.
 
@@ -14,33 +14,33 @@ The decided prices (all stages below sell these):
 
 ## Stage 1 — GitHub repo + release (the storefront window)
 
-**What it is:** this repository, public, under Bill's GitHub account (billrilea-lab). The README is the storefront; the Releases page carries the 0.4.0 package as the trial download. The tech video (11 min 20 s) and the 71-second short — both built, reviewed, and approved by Bill on December 17, 2026 — point here when they go out.
+**What it is:** this repository, public, under LemDev's GitHub account (billrilea-lab). The README is the storefront; the Releases page carries the 0.4.0 package as the trial download. The tech video (11 min 20 s) and the 71-second short — both built, reviewed, and approved by LemDev on December 17, 2026 — point here when they go out.
 
 **What it earns:** nothing directly. It is where every channel lands: a tech watches a video, comes here, downloads the trial. Without this page live, no other stage has anywhere to send people.
 
 **What blocks it:**
 
-- **Signing is not done.** The 0.4.0 build is ad-hoc signed; macOS warns on first open (the README says so, plainly, with the right-click → Open steps). The fix is one step of Bill's: the Developer ID certificate request Muse prepared is waiting on the Mac mini (Desktop → LemFan-Signing-2026 → lemfan-devid.csr). Bill uploads it at developer.apple.com, downloads the certificate, and says "downloaded" — then Muse pairs it, signs, notarizes, and rebuilds the package so it opens clean. Until then the trial download carries the warning, and that will cost some downloads.
+- **Signing is not done.** The 0.4.0 build is ad-hoc signed; macOS warns on first open (the README says so, plainly, with the right-click → Open steps). The fix is one step of LemDev's: the Developer ID certificate request Muse prepared is waiting on the Mac mini (Desktop → LemFan-Signing-2026 → lemfan-devid.csr). LemDev uploads it at developer.apple.com, downloads the certificate, and says "downloaded" — then Muse pairs it, signs, notarizes, and rebuilds the package so it opens clean. Until then the trial download carries the warning, and that will cost some downloads.
 - Nothing else. The repo content, the package, and both videos exist today.
 
 ## Stage 2 — The cash register (Paddle, and the claimstep.com shelf)
 
 **What it is:** something has to take the money and handle sales tax. Two shelves:
 
-- **Paddle** — the register. It acts as merchant of record and handles tax/VAT worldwide. Bill opens the account himself (it is his business and his bank details); Muse sets up the products and prices once the account exists.
-- **claimstep.com** — the store Bill picked on December 16, 2026 (one store for the Lem line's digital goods). LemFan gets a shelf there that hands the buyer to the register.
+- **Paddle** — the register. It acts as merchant of record and handles tax/VAT worldwide. LemDev opens the account itself (it is LemDev's business and LemDev's bank details); Muse sets up the products and prices once the account exists.
+- **claimstep.com** — the store LemDev picked on December 16, 2026 (one store for the Lem line's digital goods). LemFan gets a shelf there that hands the buyer to the register.
 
 **The counted fee math** (Paddle's published rate, 5% + 50¢ per sale, no monthly fee):
 
-- $5 sale → fee $0.75 → **Bill keeps $4.25**
-- $15 sale → fee $1.25 → **Bill keeps $13.75**
+- $5 sale → fee $0.75 → **LemDev keeps $4.25**
+- $15 sale → fee $1.25 → **LemDev keeps $13.75**
 - (Gumroad, for comparison, would keep more: a $5 sale there leaves ≈ $3.56. Lemon Squeezy is not an option — it closed to new sellers November 16, 2026.)
 
 **One catch, from Paddle's own pricing page:** products under $10 sit on **custom pricing**, so the $5 tier needs a direct ask to Paddle before launch. The $15 tier sits on the published rate either way.
 
 **What it earns:** every license sale in Stages 3–4 flows through here. Per sale: $4.25 or $13.75 kept.
 
-**What blocks it:** Bill has not opened the Paddle account yet. That is his step — business identity and payout details are his to enter.
+**What blocks it:** LemDev has not opened the Paddle account yet. That is LemDev's step — business identity and payout details are LemDev's to enter.
 
 ## Stage 3 — License keys (the lock on the door — not built)
 
@@ -61,21 +61,21 @@ The decided prices (all stages below sell these):
 
 **What exists, ready:**
 
-- **YouTube — the tech cut** (11 min 20 s): how LemFan works and how a tech licenses it. Built, reviewed, and approved by Bill December 17, 2026; held, sent to no one, until signing and the source are sorted.
+- **YouTube — the tech cut** (11 min 20 s): how LemFan works and how a tech licenses it. Built, reviewed, and approved by LemDev December 17, 2026; held, sent to no one, until signing and the source are sorted.
 - **YouTube / short-form — the 71-second short:** cut from the long video's own verified footage; same approval, same hold.
-- **TikTok — the short, once the account exists.** There is **no TikTok account yet** — the earlier web signup did not stick. The path is: Bill finishes creating the account in the TikTok app on his phone, then Muse sets the name and bio and the short can post. Cost: $0. TikTok is free for this; only ads cost money, and none are planned.
+- **TikTok — the short, once the account exists.** There is **no TikTok account yet** — the earlier web signup did not stick. The path is: LemDev finishes creating the account in the TikTok app on its phone, then Muse sets the name and bio and the short can post. Cost: $0. TikTok is free for this; only ads cost money, and none are planned.
 - **Tech communities** — **PROPOSED:** take the same two videos and the GitHub link to where Mac techs and local-AI runners already gather (forums, Discords, subreddits for Mac and local-LLM crowds). LemFan's buyer is the person running a Studio or a mini hard all day; those rooms are full of them. No cost; the work is showing up with the proof, not a pitch.
 
 **What it earns:** this stage fills the top of the funnel. The videos end at the GitHub page (Stage 1); the trial does the convincing; Stage 2 takes the money; Stage 3 makes sure the money was necessary.
 
-**What blocks it:** the hold Bill set — both videos stay unposted until the app is signed and the source folder is found, so the first strangers who arrive land on a clean-opening download. Plus the TikTok account, for that one channel.
+**What blocks it:** the hold LemDev set — both videos stay unposted until the app is signed and the source folder is found, so the first strangers who arrive land on a clean-opening download. Plus the TikTok account, for that one channel.
 
 ---
 
 ## Proposals — labeled, not decided
 
-- **Studio Pack — 5 Macs, $49. PROPOSED.** One license covering a small studio's fleet, sold on the fleet view: one screen shows every Mac's temps, fans, power, and witness state. Under $10 per Mac. Bill's pick to make, not yet priced by him.
-- **LemFan Watch — a monthly per-Mac watch service. PROPOSED.** We install and license LemFan on a customer's machines; the fleet view and Heat Witness watch them; the customer gets heat alerts and a Health Passport (the app's heat-and-fan history PDF) for repair shops, Apple Support, or resale. The machinery it runs on — API, cluster view, Heat Witness — is built and proven; the Health Passport print itself is in the app but not yet generated once. Price per Mac per month is Bill's to set. This is the bigger business: licenses are one-time small money; a watch is monthly money.
+- **Studio Pack — 5 Macs, $49. PROPOSED.** One license covering a small studio's fleet, sold on the fleet view: one screen shows every Mac's temps, fans, power, and witness state. Under $10 per Mac. LemDev's pick to make, not yet priced by LemDev.
+- **LemFan Watch — a monthly per-Mac watch service. PROPOSED.** We install and license LemFan on a customer's machines; the fleet view and Heat Witness watch them; the customer gets heat alerts and a Health Passport (the app's heat-and-fan history PDF) for repair shops, Apple Support, or resale. The machinery it runs on — API, cluster view, Heat Witness — is built and proven; the Health Passport print itself is in the app but not yet generated once. Price per Mac per month is LemDev's to set. This is the bigger business: licenses are one-time small money; a watch is monthly money.
 
 ## The fixed cost of the whole path
 
@@ -84,8 +84,8 @@ The decided prices (all stages below sell these):
 
 ## The honest order of operations
 
-1. Bill's certificate step → sign → notarize → clean package. *(Stage 1 unblocked for real)*
+1. LemDev's certificate step → sign → notarize → clean package. *(Stage 1 unblocked for real)*
 2. Find the source. *(Stage 3 unblocked)*
-3. Bill opens Paddle; Muse sets up the two products; the sub-$10 ask goes in. *(Stage 2 live)*
+3. LemDev opens Paddle; Muse sets up the two products; the sub-$10 ask goes in. *(Stage 2 live)*
 4. Build the key system into a signed 0.4.1. *(Selling becomes enforceable)*
 5. Release the hold: videos out, GitHub release public, claimstep.com shelf up. *(Stage 4 running)*
