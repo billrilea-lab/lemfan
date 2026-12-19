@@ -1,0 +1,86 @@
+DRAFT — for Bill's review. Not final until approved.
+
+=====================================================================
+LemFan — End User License Agreement (EULA)
+Version 0.4.0 package
+=====================================================================
+
+This is an agreement between you (the "User") and the publisher of
+LemFan ("LemFan," the "Software"). By installing, copying, or using
+the Software, you agree to the terms below. If you do not agree, do
+not install or use the Software, and remove it.
+
+1. WHAT YOU GET — A LICENSE, NOT OWNERSHIP
+   The Software is licensed to you, not sold. You receive a
+   non-transferable, non-exclusive license to install and use the
+   Software according to the tier you bought:
+
+   - Trial: full use for 14 days, for evaluation only.
+   - 1-Year License ($5): use on one (1) Mac, for one year from
+     purchase.
+   - Lifetime License ($15): use on up to two (2) Macs, with
+     updates provided for two (2) years from purchase.
+
+   The license is personal to the buyer. It may not be transferred,
+   assigned, rented, leased, or shared with another person.
+
+2. WHAT YOU MAY NOT DO
+   You may not:
+   - Copy the Software except for installation and one backup copy.
+   - Redistribute, repost, resell, or give away copies of the
+     Software or of your license.
+   - Resell, sublicense, or bundle the Software with any other
+     product or service for a fee, except under a separate written
+     agreement with the publisher.
+   - Reverse engineer, decompile, or disassemble the Software,
+     except to the extent that applicable law expressly gives you
+     that right and it cannot be waived by agreement.
+   - Remove or alter any copyright, license, or ownership notices
+     in the Software or its package.
+
+3. FAN CONTROL — YOUR MACHINE, YOUR RESPONSIBILITY
+   The Software reads temperatures and changes fan speeds on your
+   computer, including overriding the manufacturer's automatic fan
+   behavior while manual or curve control is active. Hardware
+   differs between models. You are responsible for how you
+   configure and use the Software on your own equipment.
+
+4. PROVIDED "AS IS"
+   THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+   OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NONINFRINGEMENT. THE PUBLISHER DOES NOT WARRANT THAT THE
+   SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED, OR THAT IT WILL
+   PREVENT HARDWARE DAMAGE, OVERHEATING, DATA LOSS, OR DOWNTIME.
+
+5. LIMIT OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE PUBLISHER'S TOTAL
+   LIABILITY FOR ANY CLAIM ARISING OUT OF OR RELATING TO THE
+   SOFTWARE OR THIS AGREEMENT SHALL NOT EXCEED THE PRICE YOU PAID
+   FOR THE LICENSE. IN NO EVENT SHALL THE PUBLISHER BE LIABLE FOR
+   INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES,
+   INCLUDING HARDWARE DAMAGE, LOSS OF DATA, OR LOSS OF PROFITS.
+
+6. UPDATES AND CHANGES
+   Updates are provided according to the tier bought (see Section
+   1). The publisher may change these terms for future versions;
+   the terms that apply to you are the ones in the package you
+   downloaded.
+
+7. ENDING THE LICENSE
+   This license ends automatically if you break any term of this
+   agreement. When it ends, you must stop using the Software and
+   remove it (the package includes an uninstaller).
+
+8. GOVERNING LAW
+   This agreement is governed by the laws of the State of Florida,
+   USA, without regard to its conflict-of-law rules.
+
+9. THE WHOLE AGREEMENT
+   This document is the entire agreement between you and the
+   publisher about the Software and replaces any earlier statements
+   about it.
+
+=====================================================================
+DRAFT — for Bill's review. Not final until approved.
+=====================================================================
