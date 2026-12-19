@@ -1,5 +1,7 @@
 # LemFan
 
+![LemFan — fan control and thermal watchdog for Apple Silicon Macs](lemfan-github-banner.png)
+
 **Fan control and a thermal watchdog for Apple Silicon Macs.**
 
 LemFan watches your Mac's heat, runs its fans on a curve you control, and — this is the part nobody else sells — it learns what "normal" looks like on *your* machine and raises the alarm when something is cooking it for no reason, naming the program doing it.
