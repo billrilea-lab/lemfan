@@ -1,4 +1,4 @@
-DRAFT — for Bill's review. Not final until approved.
+DRAFT — for LemDev's review. Not final until approved.
 
 =====================================================================
 LemFan — End User License Agreement (EULA)
@@ -82,5 +82,5 @@ not install or use the Software, and remove it.
    about it.
 
 =====================================================================
-DRAFT — for Bill's review. Not final until approved.
+DRAFT — for LemDev's review. Not final until approved.
 =====================================================================
