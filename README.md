@@ -62,8 +62,10 @@ A separate watchdog checks the fan controller every 15 seconds. If the controlle
 Prices set November 3, 2026:
 
 - **14-day free trial** — the full app.
-- **$5 — 1 year, 1 Mac**
-- **$15 — Lifetime, 2 Macs, with 2 years of updates**
+- **$5 — 1 year, 1 Mac** → **[Buy the 1-year license](https://buy.stripe.com/7sYdR985U06a8cQgj1b3q0Q)**
+- **$15 — Lifetime, 2 Macs, with 2 years of updates** → **[Buy the Lifetime license](https://buy.stripe.com/00weVd4TI2ei9gU5Enb3q0R)**
+
+Pay by card at the link; your license is confirmed by email the same day. Download the app from the Releases page on this repo.
 
 ## Install
 
